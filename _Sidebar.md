@@ -2,6 +2,9 @@
 * Tutorial
   - [[Introduction]]
   - [[Basic usage]]
+  - [[Weighting options]]
+  - [[Pre-joining segments]]
+  - [[Downscaling]]
 * Developing
   - [[Developer notes]]
 * Change log
