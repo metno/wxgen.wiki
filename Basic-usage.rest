@@ -1,0 +1,22 @@
+Wxgen has three operations:
+
+Simulation
+----------
+
+.. code-block:: bash
+
+wxgen sim [options]
+
+Creating a truth scenario
+-------------------------
+
+.. code-block:: bash
+
+wxgen truth [options]
+
+Verification
+------------
+
+.. code-block:: bash
+
+wxgen verif [options]
