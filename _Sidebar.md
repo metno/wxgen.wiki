@@ -1,7 +1,6 @@
 * [[Home|https://github.com/metno/wxgen/wiki]]
-* Tutorial
-  - [[Introduction]]
-  - [[Basic usage]]
+* [[Basic usage]]
+* [[Creating scenarios]]
   - [[Weighting options]]
   - [[Pre-joining segments]]
   - [[Downscaling]]
