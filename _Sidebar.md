@@ -4,6 +4,7 @@
   - [[Weighting options]]
   - [[Pre-joining segments]]
   - [[Downscaling]]
+* [[Verification]]
 * Developing
   - [[Developer notes]]
 * Change log
