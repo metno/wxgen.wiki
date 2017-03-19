@@ -1,0 +1,1 @@
+To increase long-term variances, segments can be pre-joined. Instead of joining two 15 day segments, the segments are pre-joined into 30 day segments by joining two segments that come from the same year.
