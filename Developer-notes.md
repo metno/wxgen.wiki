@@ -1,0 +1,1 @@
+Notes on how the software is structured
