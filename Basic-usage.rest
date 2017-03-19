@@ -3,12 +3,16 @@ Wxgen has three operations:
 Simulation
 ----------
 
+This simulates scenarios by resampling the database:
+
 .. code-block:: bash
 
    wxgen sim [options]
 
 Creating a truth scenario
 -------------------------
+
+This assembles a scenario that best represents the truth, based on the database. It connects the day 0 forecasts from the database (using ensemble member 0). When a day 0 forecast is not available, it will use the day 1 forecast from the previous initialization (and so forth until it finds one).
 
 .. code-block:: bash
 
