@@ -3,6 +3,7 @@
 * [[Creating scenarios]]
   - [[Weighting options]]
   - [[Pre-joining segments]]
+  - [[Using wavelets for matching]]
   - [[Downscaling]]
 * [[Verification]]
 * Developing
