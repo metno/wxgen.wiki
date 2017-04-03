@@ -6,6 +6,12 @@
   - [[Matching with wavelets]]
   - [[Downscaling]]
 * [[Verification]]
+  - [[Variance]]
+  - [[Timeseries]]
+  - [[Timemean]]
+  - [[Timevariance]]
+  - [[Histogram]]
+  - [[Map]]
 * Developing
   - [[Developer notes]]
 * Change log
