@@ -1,4 +1,4 @@
-Wxgen has three operations:
+Wxgen is a command-line program with three modes: sim, truth, and verif.
 
 Simulation
 ----------
