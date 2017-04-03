@@ -1,7 +1,14 @@
-To create scenarios, the -n, -t, and -o flags must be specified:
+To create scenarios, the -db, -n, -t, and -o flags must be specified:
+
+ - -db specifies a database to sample from
+ - -n specifies how many scenarios to create
+ - -t specifies how long (in number of days) the scenarios should be
+ - -o specifies what file to store the scenarios in
+
+For example, the following command:
 
 .. code-block:: bash
 
    wxgen sim -db database.nc -n 10 -t 1000 -o sim.nc
 
-This creates 10 simulations that each are 1000 days long. The results are stored in sim.nc.
+creates 10 simulations that each are 1000 days long. The results are stored in sim.nc.
