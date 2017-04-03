@@ -3,7 +3,7 @@ Wxgen is a command-line program with three modes: sim, truth, and verif.
 Simulation
 ----------
 
-This simulates scenarios by resampling the database:
+The simulation mode creates one or more scenarios of a desired length, and is run as follows:
 
 .. code-block:: bash
 
