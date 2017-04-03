@@ -4,3 +4,6 @@ The variance plot shows the variance among members for different time scales.
 
    wxgen verif sim.nc -truth truth.nc -m variance
 
+The truth scenario is broken up into yearly chunks, each of which are treated as an ensemble member. This allows variance to be computed for the truth.
+
+To compute variance, the climatology is first removed from the signal. After this, the variance is computed for all days collectively.
