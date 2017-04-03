@@ -21,6 +21,8 @@ This assembles a scenario that best represents the truth, based on the database.
 Verification
 ------------
 
+Simulations and truth scenarios can be evaluated using the verif mode>
+
 .. code-block:: bash
 
    wxgen verif [options]
