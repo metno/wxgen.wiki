@@ -15,7 +15,7 @@
   - [[Histogram]]
   - [[Map]]
 * Advanced
- - [[Creating a database]]
+  - [[Creating a database]]
 * Developing
   - [[Developer notes]]
 * Change log
