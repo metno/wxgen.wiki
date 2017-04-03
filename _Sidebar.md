@@ -1,7 +1,7 @@
 * [[Home|https://github.com/metno/wxgen/wiki]]
 * [[Basic usage]]
 * [[Creating scenarios]]
-  - [[Output scale]]
+  - [[Output scale (-s)]]
   - [[Weighting options]]
   - [[Pre-joining segments]]
   - [[Matching with wavelets]]
