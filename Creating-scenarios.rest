@@ -5,6 +5,7 @@ To create scenarios, the -n, -t, and -o flags must be specified:
    wxgen sim -n 10 -t 1000 -o sim.nc
 
 This creates 10 simulations that each are 1000 days long. The results are stored in sim.nc. By default, aggregated values are written. To create gridded output, use the -s flag (scale). -s has three options:
+
 - The default value "agg" specifies aggregated output (one value for the whole domain)
 - "large" specifies large scale, which is the same resolution as the input database
 - "small" specifies downscaled values (not yet implemented).
