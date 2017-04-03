@@ -6,6 +6,7 @@
   - [[Pre-joining segments]]
   - [[Matching with wavelets]]
   - [[Downscaling]]
+* [[Creating truth scenario]]
 * [[Verification]]
   - [[Variance]]
   - [[Timeseries]]
