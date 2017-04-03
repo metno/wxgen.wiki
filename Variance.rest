@@ -1,0 +1,6 @@
+The variance plot shows the variance among members for different time scales.
+
+.. code-block:: bash
+
+   wxgen verif sim.nc -truth truth.nc -m variance
+
