@@ -1,0 +1,9 @@
+To show a timeseries of the aggregated values, use the following command:
+
+.. code-block:: bash
+
+   wxgen verif sim1.nc sim2.nc -v 0 -m timeseries
+
+[[images/timeseries.gif]]
+
+Each member in the simulation is drawn by a separate line.
