@@ -1,0 +1,5 @@
+This wiki describes how to use wxgen. To run the examples in this wiki, you will need to download the following database [more to come].
+
+The software allows the evaluation of different generation strategies. For example, the below figure
+illustrates the length of the longest wet-spells for two competeing strategies:
+[[images/map.gif]]
