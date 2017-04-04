@@ -1,0 +1,1 @@
+This verification score measures the average change in a weather variable from one day to the next. This will hilight if the joining of segments is done properly. Ideally, the jump statistics should be the same between two consecutive days that are within one segment and two consecutive days that span two segments.
