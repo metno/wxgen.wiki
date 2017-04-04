@@ -14,6 +14,7 @@
   - [[Timevariance]]
   - [[Histogram]]
   - [[Map]]
+  - [[Jump]]
 * Advanced
   - [[Creating a database]]
 * Developing
