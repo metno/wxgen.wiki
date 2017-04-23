@@ -3,6 +3,7 @@
 * [[Creating scenarios]]
   - [[Output scale]]
   - [[Weighting options]]
+  - [[Randomization options]]
   - [[Pre-joining segments]]
   - [[Matching with wavelets]]
   - [[Downscaling]]
