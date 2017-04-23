@@ -1,0 +1,14 @@
+This shows ensemble statistics for each leadtime. The main options are -a and -tr
+
+To show the ensemble mean as a function of leadtime:
+
+.. code-block:: bash
+
+   wxgen verif sim1.nc sim2.nc -v 0 -m timestat 
+
+To show the fraction of members indicating a summer day:
+
+.. code-block:: bash
+
+   wxgen verif sim1.nc sim2.nc -v 0 -m timestat -tr summerday
+
