@@ -1,0 +1,9 @@
+Here is a summary of all the options:
+
+==== ============= ==============
+Flag Meaning       Recommendation
+==== ============= ==============
+-p   Randomization -p top5
+-m   Weight metric Doesn't matter
+-w   Weights       -w 1,1,0,0,0,0
+==== ============= ==============
