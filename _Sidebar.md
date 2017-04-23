@@ -11,10 +11,11 @@
 * [[Verification]]
   - [[Variance]]
   - [[Timeseries]]
-  - [[Timemean]]
-  - [[Timevariance]]
+  - [[Timestat]]
+  - [[Sortstat]]
   - [[Histogram]]
   - [[Map]]
+  - [[Covarmap]]
   - [[Jump]]
 * Advanced
   - [[Creating a database]]
