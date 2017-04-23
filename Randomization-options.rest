@@ -1,5 +1,6 @@
 
-Top*N* randomization
+
+Top<N> randomization
 --------------------
 Instead of allowing all trajectories to be matched, one of the top 'N' best matches can be used. The same weights are computed, however, only the top N are allowed to be chosen.
 
