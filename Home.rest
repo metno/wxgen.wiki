@@ -9,27 +9,19 @@ To run the examples in this wiki, you will need to download the ECMWF-based data
 Basic usage
 -----------
 
-Wxgen is a command-line program with three modes: sim, truth, and verif.
-
-The simulation mode creates one or more scenarios of a desired length, and is run as follows:
+Wxgen is a command-line program with three modes: simulation, truth, and verification. The **simulation** mode creates one or more scenarios of a desired length, and is run as follows:
 
 .. code-block:: bash
 
    wxgen sim [options]
 
-Creating a truth scenario
--------------------------
-
-This assembles a scenario that best represents the truth, based on the database. It connects the day 0 forecasts from the database (using ensemble member 0). When a day 0 forecast is not available, it will use the day 1 forecast from the previous initialization (and so forth until it finds one).
+The **truth** mode assembles a scenario that best represents the truth, based on the database. It connects the day 0 forecasts from the database (using ensemble member 0). When a day 0 forecast is not available, it will use the day 1 forecast from the previous initialization (and so forth until it finds one).
 
 .. code-block:: bash
 
    wxgen truth [options]
 
-Verification
-------------
-
-Simulations and truth scenarios can be evaluated using the verif mode>
+Finally, the scenarios can be evaluated using the **verification** mode as follows:
 
 .. code-block:: bash
 
