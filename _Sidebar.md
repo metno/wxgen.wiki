@@ -1,5 +1,4 @@
 * [[Home|https://github.com/metno/wxgen/wiki]]
-* [[Basic usage]]
 * [[Creating scenarios]]
   - [[Output scale]]
   - [[Weighting options]]
