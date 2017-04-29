@@ -1,8 +1,4 @@
-Introduction
-------------
-This wiki describes how to use Wxgen. 
-
-Wxgen creates weather time-series that are 1) gridded 2) arbitrarily long 3) with multiple weather variables. The program offers many different options for creating these time-series and allows a comparison of various combinations of options. For example, the below figure illustrates the length (in number of days) of the longest wet-spells for two competing strategies:
+This wiki describes how to use Wxgen. Wxgen creates weather time-series that are 1) gridded 2) arbitrarily long 3) with multiple weather variables. The program offers many different options for creating these time-series and allows a comparison of various combinations of options. For example, the below figure illustrates the length (in number of days) of the longest wet-spells for two competing strategies:
 [[images/map.gif]]
 
 Download test database
