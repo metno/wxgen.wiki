@@ -1,6 +1,6 @@
 To create scenarios, the -db, -n, -t, and -o flags must be specified:
 
-- -db specifies a database to sample from
+- -db specifies a NetCDF database to sample from
 - -n specifies how many scenarios to create
 - -t specifies how long (in number of days) the scenarios should be
 - -o specifies what file to store the scenarios in
