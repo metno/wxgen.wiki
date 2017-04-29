@@ -12,3 +12,9 @@ For example, the following command:
    wxgen sim -db database.nc -n 10 -t 1000 -o sim.nc
 
 creates 10 simulations that each are 1000 days long. The results are stored in sim.nc.
+
+For a complete list of options, run wxgen sim without arguments:
+
+.. code-block:: bash
+
+   wxgen sim -db database.nc -n 10 -t 1000 -o sim.nc
