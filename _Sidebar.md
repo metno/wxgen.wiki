@@ -17,7 +17,8 @@
   - [[Map]]
   - [[Covarmap]]
   - [[Jump]]
-* Advanced
+* Other
+  - [[Tab completion]]
   - [[Creating a database]]
 * Developing
   - [[Developer notes]]
