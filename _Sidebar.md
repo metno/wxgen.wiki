@@ -1,6 +1,5 @@
 * [[Home|https://github.com/metno/wxgen/wiki]]
 * [[Creating scenarios]]
-  - [[Output scale]]
   - [[Weighting options]]
   - [[Randomization options]]
   - [[Pre-joining segments]]
