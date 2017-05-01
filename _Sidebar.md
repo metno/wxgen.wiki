@@ -19,7 +19,7 @@
   - [[Jump]]
 * Other
   - [[Tab completion]]
-  - [[About the ECMWF-based database]]
+  - [[About the database]]
   - [[Creating your own database]]
 * Developing
   - [[Developer notes]]
