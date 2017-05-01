@@ -5,5 +5,6 @@ Flag Meaning       Recommendation
 ==== ============= ==============
 -p   Randomization -p top5
 -m   Weight metric Doesn't matter
+-j   Pre-joining   TBD
 -w   Weights       -w 1,1,0,0,0,0
 ==== ============= ==============
