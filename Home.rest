@@ -4,7 +4,7 @@ This wiki describes how to use Wxgen. Wxgen creates weather time-series that are
 Download test database
 ----------------------
 
-To run the examples in this wiki, you will need to download the ECMWF-based database. Contact Thomas Nipen to get a hold of this.
+To run the examples in this wiki, you will need to download the ECMWF-based database. Contact Thomas Nipen to get a hold of this. For more information about this dataset, check this [[wiki page|About-the-ECMWF-db]]
 
 Basic usage
 -----------
