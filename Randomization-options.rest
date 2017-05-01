@@ -18,8 +18,8 @@ This picks a random segment, but with a weighted probability given by the score.
 
 Unweighted randomization
 ------------------------
-This strategy ignores the score and selects a random segment within the same climate regime.
+This strategy ignores the score and selects a random segment within the same climate regime. This can be achieved by not specifying any weights.
 
 .. code-block:: bash
 
-   wxgen sim -db database.nc -n 10 -t 1000 -o sum.nc -w 1,2.5,2 -p none
+   wxgen sim -db database.nc -n 10 -t 1000 -o sum.nc
