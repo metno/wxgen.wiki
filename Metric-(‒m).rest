@@ -1,6 +1,5 @@
 Rmsd
 ----
-
 A metric is used when computing how similar two states are. By default, the root mean square difference between the states is used:
 
 score = sqrt(sum (w_i * diff_i^2))
