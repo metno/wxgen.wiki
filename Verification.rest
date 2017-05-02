@@ -1,4 +1,4 @@
-At this point, we will assume you have run the following commands:
+To illustrate the different verification options, create the following simulation files:
 
 .. code-block:: bash
 
