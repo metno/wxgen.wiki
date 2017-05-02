@@ -1,6 +1,4 @@
-When segments are joined together, the end state of one segment is used to search for a similar starting state. The similarity of two states are gauged using a metric. The metric computes a score for each candidate. Instead of picking the best match, wxgen does a weighted random choice, where the weight is based on the score. [more info here].
-
-The default is a root mean square difference (RMSD) metric. This is a weighted sum of the square difference for each variable in the database. The weights for each variable can be specified using -w as follows:
+When segments are joined together, the end state of one segment is used to search for a similar starting state. The similarity of two states are gauged using a metric. The metric computes a score for each candidate.
 
 .. code-block:: bash
 
