@@ -10,6 +10,13 @@ To use Wxgen, you will need to download the ECMWF-based database. Contact Thomas
 
 This database has the following variables: 2m temperature (K), precipitation (mm), sea level pressure (Pa), cloud area fraction (0-1), and zonal and meridional wind speed (m/s). These are all daily averages, except precipitation, which is a daily total.
 
+In addition to this database, we also provide an aggregated data, useful for demonstrating the verification part of Wxgen. This database has averaged values for the whole of southern Norway. To run the examples in the wiki, you should therefore have two files:
+
+.. code-block:: bash
+
+   $ ls
+   db.nc   db_agg.nc
+
 Basic usage
 -----------
 
