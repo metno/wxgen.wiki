@@ -6,7 +6,13 @@ To show a timeseries of the aggregated values, use the following command:
 
 [[images/timeseries3.gif]]
 
+Selecting variables
+-------------------
+
 Each member in the simulation is drawn by a separate line. ``-v`` selects which variables to draw. In this case, temeprature and precipitation is shown.
+
+Selecting members
+-----------------
 
 ``-e`` can be used to select which ensemble members to plot. For example, the following will only draw members 4, 5, 6, 7, and 9:
 
