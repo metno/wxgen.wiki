@@ -9,7 +9,7 @@ To show a timeseries of the aggregated values, use the following command:
 Selecting variables
 -------------------
 
-Each member in the simulation is drawn by a separate line. ``-v`` selects which variables to draw. In this case, temeprature and precipitation is shown.
+Each member in the simulation is drawn by a separate line. ``-v`` selects which variables to draw. In this case, temeprature (variable 0) and precipitation (variable 1) is shown.
 
 Selecting members
 -----------------
