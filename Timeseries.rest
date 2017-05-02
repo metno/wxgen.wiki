@@ -6,4 +6,4 @@ To show a timeseries of the aggregated values, use the following command:
 
 [[images/timeseries3.gif]]
 
-Each member in the simulation is drawn by a separate line.
+Each member in the simulation is drawn by a separate line. ``-v```selects which variables to draw.
