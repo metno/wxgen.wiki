@@ -11,4 +11,4 @@ Example
 
 Pre-joining increases the [[variance|‒m-variance]] at longer timescales:
 
-[[images/prejoin_example.gif]]
+[[images/prejoin_variance.gif]]
