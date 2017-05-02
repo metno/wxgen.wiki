@@ -19,4 +19,4 @@ The weighting reduces [[jumps|‒m-jump]] between segments at the aggregated sca
    wxgen sim -db database.nc -n 1000 -t 365 -s agg -w 1,2.5,0.001 -o weighted.nc
    wxgen verif unweighted.nc weighted.nc -m jump -tm 9
 
-[[images/jump.gif]]
+[[images/weight_jump.gif]]
