@@ -3,7 +3,7 @@
   - [[Weighting options (‒w)]]
   - [[Randomization (‒p)]]
   - [[Pre-joining (‒j)]]
-  - [[Matching with wavelets (‒wl)]]
+  - [[Wavelet matching (‒wl)]]
   - [[Database bins (‒b)]]
   - [[Metric (‒m)]]
   - [[Downscaling]]
