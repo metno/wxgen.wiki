@@ -2,8 +2,16 @@ To show a timeseries of the aggregated values, use the following command:
 
 .. code-block:: bash
 
-   wxgen verif sim1.nc sim2.nc -v 0,1 -m timeseries
+   wxgen verif noweight.nc -v 0,1 -m timeseries
 
 [[images/timeseries3.gif]]
 
-Each member in the simulation is drawn by a separate line. ``-v`` selects which variables to draw.
+Each member in the simulation is drawn by a separate line. ``-v`` selects which variables to draw. In this case, temeprature and precipitation is shown.
+
+``-e`` can be used to select which ensemble members to plot. For example, the following will only draw members 4, 5, 6, 7, and 9:
+
+.. code-block:: bash
+
+   wxgen verif noweight.nc -v 0,1 -m timeseries -e 0,4:6,9
+
+
