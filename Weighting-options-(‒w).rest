@@ -11,8 +11,10 @@ By default, the score is computed by adding the square differences multiplied by
 Example
 -------
 
+The weighting reduces jumps between segments at the aggregated scale:
+
 .. code-block:: bash
 
-   wxgen verif noweight.nc weighted.nc -m jump
+   wxgen verif noweight.nc weighted.nc -m jump -s agg
 
 [[images/jump.gif]]
