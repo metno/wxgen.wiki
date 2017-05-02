@@ -25,4 +25,4 @@ To show the fraction of members indicating a summer day:
 
    wxgen verif sim1.nc sim2.nc -v 0 -m timestat -tr summerday
 
-``-tr`` can be combined with ``-a``. That is -tr summerday -a median will give the median value of the summerday index, which will always be a 0 or a 1.
+``-tr`` can be combined with ``-a``. That is -tr summerday -a median will give the median value of the summerday index, which will always be a 0 or a 1 (so perhaps not as useful).
