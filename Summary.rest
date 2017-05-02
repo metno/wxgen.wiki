@@ -3,6 +3,7 @@ Here is a summary of all the options:
 ==== ============= ==============
 Flag Meaning       Recommendation
 ==== ============= ==============
+-b   Bin size      TBD
 -j   Pre-joining   TBD
 -m   Weight metric Doesn't matter
 -p   Randomization -p top5
