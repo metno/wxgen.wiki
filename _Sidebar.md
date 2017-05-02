@@ -2,6 +2,7 @@
 * [[Creating scenarios]]
   - [[Weighting options]]
   - [[Randomization options]]
+  - [[Database bins]]
   - [[Pre-joining segments]]
   - [[Matching with wavelets]]
   - [[Downscaling]]
