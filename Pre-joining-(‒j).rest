@@ -10,4 +10,8 @@ Example
 
 Pre-joining increases the [[variance|‒m-variance]] at longer timescales:
 
+.. code-block:: bash
+
+   wxgen verif j1.nc j2.nc -m variance -xlog
+
 [[images/prejoin_variance.gif]]
