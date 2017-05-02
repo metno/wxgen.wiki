@@ -11,7 +11,7 @@ By default, the score is computed by adding the square differences multiplied by
 Example
 -------
 
-The weighting reduces jumps between segments at the aggregated scale:
+The weighting reduces [[jumps|‒m-jump]] between segments at the aggregated scale:
 
 .. code-block:: bash
 
