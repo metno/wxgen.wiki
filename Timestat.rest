@@ -6,6 +6,12 @@ To show the ensemble mean as a function of leadtime:
 
    wxgen verif sim1.nc sim2.nc -v 0 -m timestat 
 
+Specifying aggegator
+--------------------
+
+Specifying transformation
+-------------------------
+
 To show the fraction of members indicating a summer day:
 
 .. code-block:: bash
