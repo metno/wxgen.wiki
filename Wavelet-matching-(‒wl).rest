@@ -5,3 +5,13 @@ A wavelet level of 1 means that the domain resolution is decreased by a factor o
 .. code-block:: bash
 
    wxgen sim -db database.nc -n 10 -t 1000 -o sum.nc -wl 3
+
+Example
+-------
+Wavelets reduce the jumps at the local scale:
+
+.. code-block:: bash
+   wxgen sim -db database.nc -n 21 -t 365 -w 1 -v 0 -o no_wl.nc 
+   wxgen sim -db database.nc -n 21 -t 365 -w 1 -v 0 -wl 3 -o wl3.nc 
+   wxgen sim -db database.nc -n 21 -t 365 -w 1 -v 0 -wl 4 -o wl4.nc 
+   wxgen verif no_wl.nc wl4.nc wl3.nc -m jump -tm 9
