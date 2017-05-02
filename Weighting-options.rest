@@ -7,8 +7,3 @@ The default is a root mean square difference (RMSD) metric. This is a weighted s
    wxgen sim -db database.nc -n 10 -t 1000 -o sum.nc -w 1,2.5,2
 
 Weights apply to the variables in the order they are placed in the database file. This example assigns the weight 1 to the first variable (air_temperature_2m), 2.5 to the second (precipitation_amount), and 2 to the third (sea_level_pressure).
-
-Specifying metric
------------------
-
-Another metric is the exponential metric, which is the ...
