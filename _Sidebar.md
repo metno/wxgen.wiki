@@ -1,6 +1,6 @@
 * [[Home|https://github.com/metno/wxgen/wiki]]
 * [[Creating scenarios]]
-  - [[Weighting options]]
+  - [[Weighting options (-w)]]
   - [[Randomization options]]
   - [[Pre-joining segments]]
   - [[Matching with wavelets]]
