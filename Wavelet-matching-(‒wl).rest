@@ -8,7 +8,7 @@ A wavelet level of 1 means that the domain resolution is decreased by a factor o
 
 Example
 -------
-Wavelets reduce the jumps at the local scale:
+Wavelets reduce the jumps at the local scale. Even a wavelet level of 4 (meaning that the domain is decomposed into a 2x3 grid) significantly reduces the jumps.
 
 .. code-block:: bash
 
