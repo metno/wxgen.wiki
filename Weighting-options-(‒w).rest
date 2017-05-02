@@ -6,7 +6,7 @@ When segments are joined together, the end state of one segment is used to searc
 
 Weights apply to the variables in the order they are placed in the database file. This example assigns the weight 1 to the first variable (air_temperature_2m), 2.5 to the second (precipitation_amount), and 0.001 to the third (sea_level_pressure). The weight should be proportional to the inverse of the standard deviation of the variable. The [[units|About-the-ECMWF-db] of the variables are therefore important to know. Since pressure is in Pa, the weight is proportionally smaller than the other variables.
 
-By default, the score is computed by adding the square differences multiplied by the weight for each variable. Check out [[this wiki page|Metric]] for other metric options.
+By default, the score is computed by adding the square differences multiplied by the weight for each variable. Check out [[this wiki page|‒m-metric]] for other metric options.
 
 Example
 -------
