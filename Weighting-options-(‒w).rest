@@ -2,16 +2,18 @@ When segments are joined together, the end state of one segment is used to searc
 
 .. code-block:: bash
 
-   wxgen sim -db db.nc -n 21 -t 365 -w 1,2.5,0.001 -o weighted.nc
+   wxgen sim -db db.nc -n 21 -t 365 -v 0,1,2 -w 1,2.5,0.001 -o weighted.nc
 
-Weights apply to the variables in the order they are placed in the database file. This example assigns the weight 1 to the first variable (air_temperature_2m), 2.5 to the second (precipitation_amount), and 0.001 to the third (sea_level_pressure). The weight should be proportional to the inverse of the standard deviation of the variable. The [[units|About-the-ECMWF-db] of the variables are therefore important to know. Since pressure is in Pa, the weight is proportionally smaller than the other variables.
+First of all, the ``-v 0,1,2`` selects which variables to use in the simulation (which are indexed based on the order they appear in the database, in this case the first three, which are temperature, precipitation, and sea level pressure. if ``-v`` is not specified, then all variables are used.)
+
+The ``-w 1,2.5,0.001`` are weights that apply to the selected variables (in that order). In this example, the weight 1 is given to air temperature, 2.5 to precipitation, and 0.001 to sea level pressure. The weight should be proportional to the inverse of the standard deviation of the variable. The [[units|About-the-ECMWF-db] of the variables are therefore important to know. Since sea level pressure is in Pa, the weight is proportionally smaller than the other variables.
 
 By default, the score is computed by adding the square differences multiplied by the weight for each variable. Check out [[this wiki page|Metric (‒m)]] for other metric options.
 
 Example
 -------
 
-The weighting reduces [[jumps|‒m-jump]] between segments at the aggregated scale:
+A good set of weighting options will reduce [[jumps|‒m-jump]] between segments at the aggregated scale:
 
 .. code-block:: bash
 
