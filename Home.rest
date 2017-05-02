@@ -6,6 +6,8 @@ Download test database
 
 To run the examples in this wiki, you will need to download the ECMWF-based database. Contact Thomas Nipen to get a hold of this. For more information about this dataset, check [[this wiki page|About-the-ECMWF-db]].
 
+This database has the following variables: 2m temperature, precipitation, sea level pressure, cloud area fraction, and zonal and meridional wind speed. These are all daily averages, except precipitation, which is a daily total.
+
 Basic usage
 -----------
 
