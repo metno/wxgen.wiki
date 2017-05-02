@@ -18,3 +18,5 @@ Wavelets reduce the jumps at the local scale:
    wxgen verif no_wl.nc wl4.nc wl3.nc -m jump -tm 9
 
 [[images/wavelet_jump.gif]]
+
+Note that the jump statistics for the aggregated scale are not changed.
