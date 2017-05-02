@@ -5,6 +5,7 @@
   - [[Database bins]]
   - [[Pre-joining segments]]
   - [[Matching with wavelets]]
+  - [[Metric]]
   - [[Downscaling]]
   - [[Summary]]
 * [[Creating truth scenarios]]
