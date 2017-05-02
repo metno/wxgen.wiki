@@ -4,7 +4,7 @@ For each candidate trajectory, the score is computed and a random trajectory in 
 
 .. code-block:: bash
 
-   wxgen sim -db database.nc -n 10 -t 1000 -o sum.nc -w 1,2.5,2 -p top5
+   wxgen sim -db db_agg.nc -n 1000 -t 365 -w 1,2.5,0.001 -p top5 -o top5.nc 
 
 This is the default randomization policy.
 
@@ -14,7 +14,7 @@ This picks a random trajectory, but with a weighted probability given by the sco
 
 .. code-block:: bash
 
-   wxgen sim -db database.nc -n 10 -t 1000 -o sum.nc -w 1,2.5,2 -p random
+   wxgen sim -db db_agg.nc -n 1000 -t 365 -w 1,2.5,0.001 -p random -o random.nc 
 
 Unweighted randomization
 ------------------------
@@ -22,4 +22,4 @@ This strategy ignores the score and selects a random segment within the same cli
 
 .. code-block:: bash
 
-   wxgen sim -db database.nc -n 10 -t 1000 -o sum.nc
+   wxgen sim -db db_agg.nc -n 1000 -t 365 -o noweight.nc 
