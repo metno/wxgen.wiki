@@ -1,1 +1,13 @@
-Another metric is the exponential metric, which is the ...
+A metric is used when computing how similar two states are. By default, the root mean square difference between the states is used:
+
+score = sqrt(sum (w_i * diff_i^2))
+
+where w_i are the weights for variable i and diff_i is the difference between the state for variable i.
+
+Another metric is the exponential metric, which is computed as follows:
+
+score = exp(-sum(w_i * abs(diff))
+
+This score does not change the relative ranking of the states (so it has no impact on the -p top<N> policy), but it allows you to alter the relative probability of picking the different states. For ``-p random`` this means that the higher the weights, the less likely it is to pick a state that has a poor match.
+
+[In the future, other metrics may be implemented]
