@@ -1,8 +1,6 @@
-When joining segments together, 
-
 Top<N> randomization
 --------------------
-Instead of allowing all trajectories to be matched, one of the top 'N' best matches can be used. The same weights are computed, however, only the top N are allowed to be chosen.
+For each candidate trajectory, the score is computed and a random trajectory in the top 'N' matches is selected. The following uses one of the top 5 trajectories for each match:
 
 .. code-block:: bash
 
@@ -10,7 +8,7 @@ Instead of allowing all trajectories to be matched, one of the top 'N' best matc
 
 Weighted randomization
 ----------------------
-This picks a random segment, but with a weighted probability given by the score. That is, a segment with twice the score of another segment will have twice the probability of being selected. This gives more randomization than the top<N> approach, however it will allow poor matches to be chosen (however with low probability).
+This picks a random trajectory, but with a weighted probability given by the score. That is, a segment with twice the score of another segment will have twice the probability of being selected. This gives more randomization than the top<N> approach, however it will allow poor matches to be chosen (however with low probability).
 
 .. code-block:: bash
 
