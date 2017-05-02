@@ -3,3 +3,10 @@ To increase long-term variances, segments can be pre-joined. Instead of joining 
 .. code-block:: bash
 
    wxgen sim -db database.nc -n 10 -t 1000 -o sum.nc -j 2
+
+Example
+-------
+
+Pre-joining increases the [[variance|‒m-variance]] at longer timescales:
+
+[[images/prejoin_example.gif]]
