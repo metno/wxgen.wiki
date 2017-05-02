@@ -1,7 +1,9 @@
+Set up
+------
+
 To illustrate the different verification options, create the following simulation files:
 
 .. code-block:: bash
 
    wxgen sim -db database.nc -n 21 -t 365 -s large -o noweight.nc
    wxgen truth -db database.nc -n 21 -t 365 -s large -o truth.nc
-
