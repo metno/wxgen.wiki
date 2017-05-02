@@ -19,13 +19,15 @@ Wxgen is a command-line program with three modes: simulation, truth, and verific
 
    wxgen sim [options]
 
+The output from this is a gridded NetCDF file that could be used for hydrological modelling.
+
 The **truth** mode assembles a scenario that best represents the truth, based on the database. It connects the day 0 forecasts from the database (using ensemble member 0). When a day 0 forecast is not available, it will use the day 1 forecast from the previous initialization (and so forth until it finds one).
 
 .. code-block:: bash
 
    wxgen truth [options]
 
-Finally, the scenarios can be evaluated using the **verification** mode as follows:
+Finally, the scenarios can be evaluated and plotted using the **verification** mode as follows:
 
 .. code-block:: bash
 
