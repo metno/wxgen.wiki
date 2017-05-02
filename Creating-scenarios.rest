@@ -9,9 +9,9 @@ For example, the following command:
 
 .. code-block:: bash
 
-   wxgen sim -db database.nc -n 10 -t 1000 -o sim.nc
+   wxgen sim -db db.nc -n 21 -t 365 -o sim.nc
 
-creates 10 simulations that each are 1000 days long. The results are stored in sim.nc.
+creates 21 simulations that each are 365 days long. The results are stored in sim.nc.
 
 For a complete list of options, run wxgen sim without arguments:
 
@@ -29,5 +29,6 @@ By default, aggregated values are written. To create gridded output, use the -s 
 
 .. code-block:: bash
 
-   wxgen sim -db database.nc -n 10 -t 1000 -o sim.nc -s large
+   wxgen sim -db database.nc -n 21 -t 365 -o sim.nc -s agg
 
+The ``-s agg`` option is useful when you want to test the verification system in Wxgen, since the files are must smaller.
