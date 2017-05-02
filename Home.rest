@@ -32,3 +32,8 @@ Finally, the scenarios can be evaluated and plotted using the **verification** m
 .. code-block:: bash
 
    wxgen verif [options]
+
+About this tutorial
+-------------------
+
+The first part (creating scenarios) goes through the command-line options for creating scenarios. This part shows verification examples of why each option is beneficial. The third part is designed to be a reference for the different verification options.
