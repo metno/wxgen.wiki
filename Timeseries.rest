@@ -4,6 +4,6 @@ To show a timeseries of the aggregated values, use the following command:
 
    wxgen verif sim1.nc sim2.nc -v 0 -m timeseries
 
-[[images/timeseries.gif]]
+[[images/timeseries3.gif]]
 
 Each member in the simulation is drawn by a separate line.
