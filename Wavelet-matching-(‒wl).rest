@@ -19,4 +19,4 @@ Wavelets reduce the jumps at the local scale:
 
 [[images/wavelet_jump.gif]]
 
-Note that the jump statistics for the aggregated scale are not changed.
+Note that the jump statistics for the aggregated scale are not changed, since the non-wavelet approach does this well already.
