@@ -19,8 +19,8 @@
   - [[Covarmap]]
   - [[Jump]]
 * Other
-  - [[Tab completion]]
   - [[About the ECMWF db]]
+  - [[Tab completion]]
   - [[Creating your own db]]
 * Developing
   - [[Developer notes]]
