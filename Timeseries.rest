@@ -20,4 +20,11 @@ Selecting members
 
    wxgen verif noweight.nc -v 0,1 -m timeseries -e 0,4:6,9
 
+Specifying a gridpoint
+----------------------
 
+By default, all gridpoints are averaged together when showing the timeseries. Use the ``-lat`` and ``-lon`` flags to specify a latitude and longitude (in degress), which will then plot the timeseries for the nearest gridpoint:
+
+.. code-block:: bash
+
+   wxgen verif noweight.nc -v 0 -m timeseries -lat 60 -lon 10
