@@ -13,7 +13,7 @@ By default, the score is computed by adding the square differences multiplied by
 Example
 -------
 
-A good set of weighting options will reduce [[jumps|‒m-jump]] between segments at the aggregated scale:
+A good set of weighting options will reduce [[jumps|‒m-jump]] between segments at the aggregated scale. The diagram shows that the average absolute change in temperature is larger between day 8 and 9, than between any other pairs of consecutive days. The transition from day 8 to 9 corresponds to the time when a new segment is attached to a previous segment.
 
 .. code-block:: bash
 
