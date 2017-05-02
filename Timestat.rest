@@ -9,6 +9,13 @@ To show the ensemble mean as a function of leadtime:
 Specifying aggegator
 --------------------
 
+By default, ``-m timestat`` shows the mean across the ensemble. Use ``-a`` to specify a different aggregator, such as median, std, variance, range, iqr, and a few others:
+
+.. code-block:: bash
+
+   wxgen verif sim1.nc sim2.nc -v 0 -m timestat -a variance
+
+
 Specifying transformation
 -------------------------
 
