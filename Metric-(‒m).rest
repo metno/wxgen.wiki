@@ -25,4 +25,6 @@ score = exp(-sum(w_i * abs(diff))
 
 This score does not change the relative ranking of the states (so it has no impact on the -p top<N> policy), but it allows you to alter the relative probability of picking the different states. For ``-p random`` this means that the higher the weights, the less likely it is to pick a state that has a poor match.
 
+Other
+-----
 [In the future, other metrics may be implemented]
