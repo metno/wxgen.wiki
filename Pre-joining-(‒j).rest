@@ -4,7 +4,6 @@ To increase long-term variances, segments can be pre-joined. Instead of joining 
 
    wxgen sim -db database.nc -n 1000 -t 365 -o j1.nc -j 1
    wxgen sim -db database.nc -n 1000 -t 365 -o j2.nc -j 2
-   wxgen sim -db database.nc -n 1000 -t 365 -o j3.nc -j 3
 
 Example
 -------
