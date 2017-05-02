@@ -6,4 +6,4 @@ When segments are joined together, the end state of one segment is used to searc
 
 Weights apply to the variables in the order they are placed in the database file. This example assigns the weight 1 to the first variable (air_temperature_2m), 2.5 to the second (precipitation_amount), and 2 to the third (sea_level_pressure).
 
-By default, the score is computed by adding the square differences multiplied by the weight for each variable. Check out [[this wiki page|Metric]] for other metric options
+By default, the score is computed by adding the square differences multiplied by the weight for each variable. Check out [[this wiki page|Metric]] for other metric options.
