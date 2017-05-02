@@ -28,3 +28,13 @@ To show the fraction of members indicating a summer day (daily average temperatu
 Wxgen first transforms the variable into a 0 or 1 value, and then averages these values (since the default aggregator is the mean). The value can therefore be interpreted as the fraction of days that are summer days.
 
 ``-tr`` can be combined with ``-a``. That is ``-tr summerday -a median`` will give the median value of the summerday binary values, which will therefore always be 0 or 1 (so perhaps not as useful).
+
+Time modulus
+------------
+Since the scenarios are sampled by joining 10 day segments together, it is useful to see the statistics for each of the leadtimes from the originating database. This can be achived by transforming the timescale using a modulus.
+
+``-tm 9`` can be used when the database has 10 days.
+
+.. code-block:: bash
+
+   wxgen verif sim1.nc sim2.nc -v 0 -m timestat -tm 9
