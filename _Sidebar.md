@@ -15,9 +15,10 @@
   - [[‒m variance]]
   - [[‒m sortstat]]
   - [[‒m histogram]]
+  - [[‒m autocorr]]
+  - [[‒m jump]]
   - [[‒m map]]
   - [[‒m covarmap]]
-  - [[‒m jump]]
 * Other
   - [[About the ECMWF db]]
   - [[Tab completion]]
