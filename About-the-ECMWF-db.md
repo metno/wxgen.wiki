@@ -5,3 +5,7 @@ Drift correction
 For some forecast parameters, the model has a climatology that varies with leadtime. That is, the first day of the forecast could be dryer or wetter on average than the other forecast days. In addition, the first day may have greater or less spread of possible states than the other days.
 
 This can be problematic for two reasons: 1) The "truth" dataset (i.e. the first day of the forecasts) will have a different climatology than the simulation; 2) The end states of a 10-day trajectory can end up in a state that is rare for the beginning state, thereby incorrectly sampling the distribution.
+
+Estimation of radiation
+-----------------------
+The raw data in the database does not include incoming solar radiation. We diagnose this value [more from Cristian here].
