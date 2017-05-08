@@ -10,7 +10,7 @@ This can be problematic for two reasons:
 1) The "truth" dataset (i.e. the first day of the forecasts) will have a different climatology than the simulation
 2) The end states of a 10-day trajectory can end up in a state that is rare for the beginning state, thereby incorrectly sampling the distribution.
 
-To fix this, a quantile mapping correction has been applied to each leadtime. That is, leadtimes 1-9 have been adjusted such that they have the same frequency of values as leadtime 0. This proceedure is done separately on every gridpoint.
+To fix this, a quantile mapping correction has been applied to each leadtime. That is, leadtimes 1-9 have been adjusted such that they have the same frequency of values as leadtime 0. This proceedure is done separately on every gridpoint. Currently, we have not done this separately for each season.
 
 Estimation of solar radiation
 -----------------------------
