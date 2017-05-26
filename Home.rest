@@ -40,6 +40,10 @@ Finally, the scenarios can be evaluated and plotted using the **verification** m
 
    wxgen verif [options]
 
+Memory usage
+------------
+Creating scenarios can require a large amount of memory. However, the ``-mem`` option can be used to limit the amount of memory used. For example ``-mem 5`` will force wxgen to only load about 5 GB of data from the database at once. This will in general mean that it will take longer to produce scenarios, since data may have to be read multiple times.
+
 About this tutorial
 -------------------
 
