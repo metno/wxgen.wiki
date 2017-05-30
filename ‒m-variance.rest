@@ -2,7 +2,7 @@ The variance plot shows the variance among members for different time scales.
 
 .. code-block:: bash
 
-   wxgen verif sim.nc -truth truth.nc -m variance
+   wxgen verif sim.nc truth.nc -m variance
 
 The truth scenario is broken up into yearly chunks, each of which are treated as an ensemble member. This allows variance to be computed for the truth.
 
