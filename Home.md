@@ -1,8 +1,10 @@
 This wiki describes how to use Wxgen. 
 Wxgen creates weather time-series that are: 
-1) **gridded** 
-2) **arbitrarily long** 
-3) with **multiple** weather variables. 
+
+1.  **gridded** 
+1.  **arbitrarily long** 
+1.  with **multiple** weather variables. 
+
 The program offers many different options for creating these time-series and allows a comparison of various combinations of options.
 
 The generator uses a database of large scale weather sequences from the ECMWF model. The generator can create gridded output on the same scale as the database (0.25° by 0.25°). Below is an example of 10 simulations of 1000 day length for temperature and precipitation for a single point (Oslo):
@@ -13,7 +15,12 @@ Download test database
 
 To use Wxgen, you will need to download the ECMWF-based database. Contact Thomas Nipen to get a hold of this. For more information about this dataset, check [[this wiki page|About-the-ECMWF-db]].
 
-This database has the following variables: 2m temperature (K), precipitation (mm), sea level pressure (Pa), cloud area fraction (0-1), and zonal and meridional wind speed (m/s). These are all daily averages, except precipitation, which is a daily total.
+This database has the following variables: 
+2m temperature (K), precipitation (mm)
+1.  sea level pressure (Pa)
+1.  cloud area fraction (0-1) 
+1.  zonal and meridional wind speed (m/s). 
+These are all daily averages, except precipitation, which is a daily total.
 
 In addition to this database, we also provide an aggregated data, useful for demonstrating the verification part of Wxgen. This database has averaged values for the whole of southern Norway. To run the examples in the wiki, you should therefore have two files:
 
@@ -25,7 +32,12 @@ In addition to this database, we also provide an aggregated data, useful for dem
 Basic usage
 -----------
 
-Wxgen is a command-line program with three modes: simulation, truth, and verification. The **simulation** mode creates one or more scenarios of a desired length, and is run as follows:
+Wxgen is a command-line program with three modes: 
+1. simulation
+1.  truth
+1. verification. 
+
+The **simulation** mode creates one or more scenarios of a desired length, and is run as follows:
 
 .. code-block:: bash
 
