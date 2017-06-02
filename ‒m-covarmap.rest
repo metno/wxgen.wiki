@@ -5,3 +5,7 @@ This shows the anomaly correlation between every point in the domain and a speci
    wxgen verif sim1.nc sim2.nc -v 0 -m covarmap -lat 60 -lon 10 -clim 0.8,1
 
 [[images/covarmap.gif]]
+
+
+
+The [-clim] option define the colorbar limits (lower, upper)
