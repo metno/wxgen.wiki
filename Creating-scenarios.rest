@@ -31,4 +31,4 @@ By default, aggregated values are written. To create gridded output, use the -s 
 
    wxgen sim -db db.nc -n 21 -t 365 -o sim.nc -s agg
 
-The ``-s agg`` option is useful when you want to test the verification system in Wxgen, since the files are must smaller.
+The ``-s agg`` option is useful when you want to test the verification system in Wxgen, since the files are much smaller.
