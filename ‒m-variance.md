@@ -11,4 +11,4 @@ Example
 
 .. code-block:: bash
 
-    wxgen verif -v 0 truth.nc sim_random.nc sim_weight1.nc -m variance
+    wxgen verif -v 0 truth.nc  -m variance
