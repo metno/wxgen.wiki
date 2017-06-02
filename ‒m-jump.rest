@@ -2,7 +2,7 @@ This verification score measures the average change in a weather variable from o
 
 .. code-block:: bash
 
-   wxgen verif sim1.nc sim2.nc truth -m jump -v 0
+   wxgen verif sim1.nc sim2.nc truth -m jump -tm 9 -v 0
 
 In this example, the average absolute jumps (for temperature) is constant for all pairs of consecutive days, except from day 8 to 9, which is much larger. This means that the joining isn't restrictive enough.
 [[images/jump.gif]]
