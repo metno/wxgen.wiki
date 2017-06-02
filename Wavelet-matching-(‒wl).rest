@@ -1,6 +1,6 @@
-When states are to be matched, a wavelet decomosition of the gridded field can be used to give a better match than using the areal averages.
+When states are to be matched, a wavelet decomposition of the gridded field can be used to give a better match than using the areal averages.
 
-A wavelet level of 1 means that the domain resolution is decreased by a factor of 2 in each direction. A level of 2 gives a reduction of 4 in each direction.
+A wavelet level of 1 means that the domain resolution is decreased by a factor of 2 in each direction (that is, a grid 20x20 is decreased into one 10x10). A level of 2 gives a reduction of 4 in each direction.
 
 .. code-block:: bash
 
