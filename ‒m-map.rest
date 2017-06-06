@@ -4,8 +4,10 @@ For example using the command:
 
 .. code-block:: bash
 
+   wxgen verif sim1.nc sim2.nc truth.nc -m map -tr wetday -a consecutive
+
+
 We get a map of the longest sequence of wet days present in each of the three databases
 
-   wxgen verif sim1.nc sim2.nc truth.nc -m map -tr wetday -a consecutive
 
 [[images/map.gif]]
