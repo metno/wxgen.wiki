@@ -3,6 +3,8 @@ Specifically, it sets how many days each bin consists of. At the moment, by defa
 
 Higher values of [-b] give larger  bins. This allows the trajectories to drift away from what is climatologically possible for a day. Too narrow bins will reduce the chance to find a good match.
 
+The default value is set to 0. This means that, for a sequence ending on the June 10th, the algorithm will search for a match between sequences starting from the June 1st to June 20th.   
+
 
 Example
 -----------
