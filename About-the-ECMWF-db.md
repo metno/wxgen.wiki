@@ -1,6 +1,6 @@
 The database use to sample the large scale fields is based on the ECMWF ensemble reforecasts. Twice a week, the ECMWF reruns their current operational model for a number of past days. In particular, on January 16th 2017, the model was rerun for all January 16th's from 1997 to 2016. Instead of a full ensemble, only 5 members are run.
 
-[[Download the database|http://thredds.met.no/thredds/fileServer/metusers/thomasn/wxgen/database_with_calibration.nc]].
+[[Download the database here|http://thredds.met.no/thredds/fileServer/metusers/thomasn/wxgen/database_with_calibration.nc]].
 
 [Add information about how they run this twice a week]
 
