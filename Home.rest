@@ -13,7 +13,7 @@ The generator uses a database of large scale weather sequences from the ECMWF mo
 Download test database
 ----------------------
 
-To use Wxgen, you will need to download the ECMWF-based database. Contact Thomas Nipen to get a hold of this. For more information about this dataset, check [[this wiki page|About-the-ECMWF-db]].
+To use Wxgen, you will need to download the ECMWF-based database, which is available [[here|http://thredds.met.no/thredds/fileServer/metusers/thomasn/wxgen/database_with_calibration.nc]] For more information about this dataset, check [[this wiki page|About-the-ECMWF-db]].
 
 This database has the following variables: 
 2m temperature (K), precipitation (mm)
