@@ -17,7 +17,7 @@ A good set of weighting options will reduce [[jumps|‒m-jump]] between segments
 
 .. code-block:: bash
 
-   wxgen sim -db db_agg.nc -n 1000 -t 365 -o unweighted.nc
+   wxgen sim -db db_agg.nc -n 1000 -t 365 -w 0 -o unweighted.nc
    wxgen sim -db db_agg.nc -n 1000 -t 365 -w 1 -o weighted.nc
    wxgen verif unweighted.nc weighted.nc -m jump -tm 9
 
