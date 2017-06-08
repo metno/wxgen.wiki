@@ -13,16 +13,26 @@ The generator uses a database of large scale weather sequences from the ECMWF mo
 Download test database
 ----------------------
 
-To use Wxgen, you will need to download the ECMWF-based database, which is available [[here|http://thredds.met.no/thredds/fileServer/metusers/thomasn/wxgen/database_with_calibration.nc]]. For more information about this dataset, check [[this wiki page|About-the-ECMWF-db]].
+To use Wxgen, you will need to download the ECMWF-based database:
+- [[gridded database|http://thredds.met.no/thredds/fileServer/metusers/thomasn/wxgen/db.nc]]
+- [[aggregated database|http://thredds.met.no/thredds/fileServer/metusers/thomasn/wxgen/db_agg.nc]]
 
-This database has the following variables: 
-2m temperature (K), precipitation (mm)
-1.  sea level pressure (Pa)
-1.  cloud area fraction (0-1) 
-1.  zonal and meridional wind speed (m/s). 
+For more information about this dataset, check [[this wiki page|About-the-ECMWF-db]]. 
+
+The gridded database contains data on a lat/lon grid for southern Norway, whereas the aggregated databae provides the average value for the whole domain. The aggregated database is useful for demonstrating the verification part of Wxgen.
+
+The databases have the following variables: 
+- 2m temperature (K)
+- precipitation (mm)
+- sea level pressure (Pa)
+- cloud area fraction (0-1) 
+- zonal wind speed (m/s)
+- meridional wind speed (m/s)
+- incoming solar radiation (W/m2)
+
 These are all daily averages, except precipitation, which is a daily total.
 
-In addition to this database, we also provide an aggregated data, useful for demonstrating the verification part of Wxgen. This database has averaged values for the whole of southern Norway. To run the examples in the wiki, you should therefore have two files:
+To run the examples in the wiki, you should therefore have two files:
 
 .. code-block:: bash
 
