@@ -1,9 +1,9 @@
 This wiki describes how to use Wxgen. 
 Wxgen creates weather time-series that are: 
 
-1.  **gridded** 
-1.  **arbitrarily long** 
-1.  with **multiple** weather variables. 
+- **gridded** 
+- **arbitrarily long** 
+- with **multiple** weather variables. 
 
 The program offers many different options for creating these time-series and allows a comparison of various combinations of options.
 
@@ -14,14 +14,14 @@ Download test database
 ----------------------
 
 To use Wxgen, you will need to download the ECMWF-based database:
+
 - [[gridded database|http://thredds.met.no/thredds/fileServer/metusers/thomasn/wxgen/db.nc]]
 - [[aggregated database|http://thredds.met.no/thredds/fileServer/metusers/thomasn/wxgen/db_agg.nc]]
 
-For more information about this dataset, check [[this wiki page|About-the-ECMWF-db]]. 
-
-The gridded database contains data on a lat/lon grid for southern Norway, whereas the aggregated databae provides the average value for the whole domain. The aggregated database is useful for demonstrating the verification part of Wxgen.
+The gridded database contains data on a lat/lon grid for southern Norway and is the main database for creating scenarios. The aggregated database provides the average value for the whole domain and is only useful for demonstrating the verification part of Wxgen. For more information about how these databases were created, check [[this wiki page|About-the-ECMWF-db]]. 
 
 The databases have the following variables: 
+
 - 2m temperature (K)
 - precipitation (mm)
 - sea level pressure (Pa)
