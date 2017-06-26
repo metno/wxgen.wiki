@@ -2,6 +2,18 @@ The database use to sample the large scale fields is based on the ECMWF ensemble
 
 [[Download the database here|http://thredds.met.no/thredds/fileServer/metusers/thomasn/wxgen/database_with_calibration.nc]].
 
+The database has the following variables:
+
+    2m temperature (K)
+    precipitation (mm)
+    sea level pressure (Pa)
+    cloud area fraction (0-1)
+    zonal wind speed (m/s)
+    meridional wind speed (m/s)
+    incoming solar radiation (W/m2)
+
+These are all daily averages, except precipitation, which is a daily total.
+
 Drift correction
 ----------------
 For some forecast parameters, the model has a climatology that varies with leadtime. That is, the first day of the forecast could be dryer or wetter on average than the other forecast days. In addition, the first day may have greater or less spread of possible states than the other days.
