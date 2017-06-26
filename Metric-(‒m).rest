@@ -25,6 +25,17 @@ score = exp(-sum(w_i * abs(diff))
 
 This score does not change the relative ranking of the states (so it has no impact on the -p top<N> policy), but it allows you to alter the relative probability of picking the different states. For ``-p random`` this means that the higher the weights, the less likely it is to pick a state that has a poor match.
 
+Mad
+---
+Another metric is the mean absolute distance, which is defined as follows:
+
+score = (sum (w_i * abs(diff_i)))
+
+.. code-block:: bash
+
+   wxgen sim -db db.nc -n 21 -t 365 -v 0,1,2 -w 1,2.5,0.001 -m mad-o mad1.nc
+   wxgen sim -db db.nc -n 21 -t 365 -v 0,1,2 -w 2,5,0.002 -m mad -o mad2.nc
+
 Other
 -----
 [In the future, other metrics may be implemented]
