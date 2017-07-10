@@ -1,0 +1,10 @@
+This plot shows the auto-correlation for different timescales.
+
+Example
+----------
+
+.. code-block:: bash
+
+   wxgen verif truth.nc sim.nc -v 0 -m autocorr -xlog
+   
+[[images/autocorr.png]]

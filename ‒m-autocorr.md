@@ -1,1 +1,0 @@
-This plot shows the auto-correlation for different timescales.
