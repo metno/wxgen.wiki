@@ -12,3 +12,12 @@ Example
 .. code-block:: bash
 
     wxgen verif -v 0 truth.nc  -m variance
+
+
+To make the plot easier to read it is possible to log-transform the axis: 
+
+
+.. code-block:: bash
+
+    wxgen verif -v 0 truth.nc  -m variance -xlog -ylog
+
