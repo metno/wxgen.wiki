@@ -21,8 +21,8 @@
   - [[‒m covarmap]]
 * Other
   - [[About the ECMWF db]]
-  - [[Tab completion]]
   - [[Creating your own db]]
+  - [[Tab completion]]
 * Developing
   - [[Developer notes]]
 * Change log
