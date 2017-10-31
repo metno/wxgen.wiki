@@ -4,13 +4,15 @@ The database use to sample the large scale fields is based on the ECMWF ensemble
 
 The database has the following variables:
 
-    2m temperature (K)
-    precipitation (mm)
-    sea level pressure (Pa)
-    cloud area fraction (0-1)
-    zonal wind speed (m/s)
-    meridional wind speed (m/s)
-    incoming solar radiation (W/m2)
+| Variable        | units
+|-----------------|---------
+| 2m temperature  | K
+| Precipitation   | mm
+| Sea level pressure | Pa
+| Cloud area fraction | 0-1
+| Zonal wind speed | m/s
+| Meridional wind speed | m/s
+| Incoming solar radiation | W/m2
 
 These are all daily averages, except precipitation, which is a daily total.
 
