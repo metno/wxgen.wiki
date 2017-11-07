@@ -2,9 +2,11 @@ The variance plot shows the variance among members for different time scales (da
 
 .. code-block:: bash
 
-   wxgen verif sim.nc truth.nc -m variance
+   wxgen verif truth.nc unweighted.nc weighted.nc -v 0 -m variance -xlog
 
 To compute variance, the climatology is first removed from the signal. After this, the variance is computed for all days collectively.
+
+[[images/variance_1.gif]]
 
 Example
 -------
