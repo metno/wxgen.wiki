@@ -5,5 +5,6 @@ To illustrate the different verification options, create the following simulatio
 
 .. code-block:: bash
 
-   wxgen sim -db database.nc -n 21 -t 365 -s large -o noweight.nc
-   wxgen truth -db database.nc -n 21 -t 365 -s large -o truth.nc
+   wxgen sim -db db.nc -n 21 -t 365 -v 0,1,2 -w 1,2.5,0.001 -o weighted.nc
+   wxgen sim -db db.nc -n 21 -t 365 -s large -o noweight.nc
+   wxgen truth -db db.nc -n 21 -t 365 -s large -o truth.nc
