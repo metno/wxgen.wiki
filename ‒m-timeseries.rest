@@ -2,7 +2,7 @@ To show a timeseries of the aggregated values, use the following command:
 
 .. code-block:: bash
 
-   wxgen verif noweight.nc -v 0,1 -m timeseries
+   wxgen verif unweighted.nc weighted.nc -v 0,1 -m timeseries
 
 [[images/timeseries3.gif]]
 
