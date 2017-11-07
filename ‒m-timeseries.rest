@@ -6,6 +6,8 @@ To show a timeseries of the aggregated values, use the following command:
 
 [[images/timeseries.gif]]
 
+Each column shows a different variable (specified by -v) and each row is a different simulation.
+
 Selecting variables
 -------------------
 
