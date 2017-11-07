@@ -2,7 +2,9 @@ This shows ensemble statistics for each leadtime. By default, the plot shows the
 
 .. code-block:: bash
 
-   wxgen verif noweight.nc -v 0 -m timestat 
+   wxgen verif truth.nc unweighted.nc weighted.nc -v 0 -m timestat 
+
+[[images/timestat.gif]]
 
 Specifying aggegator
 --------------------
@@ -11,8 +13,9 @@ By default, ``-m timestat`` shows the mean across the ensemble. Use ``-a`` to sp
 
 .. code-block:: bash
 
-   wxgen verif sim1.nc sim2.nc -v 0 -m timestat -a variance
+   wxgen verif truth.nc unweighted.nc weighted.nc -v 0 -m timestat -a variance
 
+[[images/timestat_variance.gif]]
 
 Specifying transformation
 -------------------------
@@ -21,7 +24,9 @@ To show the fraction of members indicating a summer day (daily average temperatu
 
 .. code-block:: bash
 
-   wxgen verif sim1.nc sim2.nc -v 0 -m timestat -tr summerday
+   wxgen verif truth.nc unweighted.nc weighted.nc -v 0 -m timestat -tr summerday
+
+[[images/timestat_summerday.gif]]
 
 Wxgen first transforms the variable into a 0 or 1 value, and then averages these values (since the default aggregator is the mean). The value can therefore be interpreted as the fraction of days that are summer days.
 
