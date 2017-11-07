@@ -1,7 +1,9 @@
-The distribution plot shows the variability of long-term averages for different members.
+The distribution plot shows the (long-term) average for each scenario. Since the scenarios are one year long, the following shows the distribution of yearly temperatures:
 
 .. code-block:: bash
 
    wxgen verif truth.nc unweighted.nc weighted.nc -v 0 -m distribution
 
 [[images/distribution.gif]]
+
+Each dot in the graph is a scenario. As was evident in the ``-m variance`` figure, the imulated scenarios do not have as many extreme yearly temperature averages.
