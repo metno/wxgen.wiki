@@ -1,0 +1,7 @@
+The distribution plot shows the variability of long-term averages for different members.
+
+.. code-block:: bash
+
+   wxgen verif truth.nc unweighted.nc weighted.nc -v 0 -m distribution
+
+
