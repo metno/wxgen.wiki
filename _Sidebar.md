@@ -13,12 +13,12 @@
   - [[‒m timeseries]]
   - [[‒m timestat]]
   - [[‒m variance]]
-  - [[‒m sortstat]]
   - [[‒m histogram]]
   - [[‒m autocorr]]
   - [[‒m jump]]
   - [[‒m map]]
   - [[‒m covarmap]]
+  - [[‒m sortstat]]
 * Other
   - [[About the ECMWF db]]
   - [[Creating your own db]]
