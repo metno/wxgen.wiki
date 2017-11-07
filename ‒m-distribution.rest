@@ -4,4 +4,4 @@ The distribution plot shows the variability of long-term averages for different 
 
    wxgen verif truth.nc unweighted.nc weighted.nc -v 0 -m distribution
 
-
+[[images/distribution.gif]]
