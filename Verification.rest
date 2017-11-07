@@ -1,5 +1,5 @@
-Set up
-------
+Setup
+-----
 
 To illustrate the different verification options, create the following simulation files:
 
