@@ -4,7 +4,7 @@ For example using the command:
 
 .. code-block:: bash
 
-   wxgen verif sim1.nc sim2.nc truth.nc -m map -tr wetday -a consecutive
+   wxgen verif truth.nc unweighted.nc weighted.nc -m map -tr wetday -a consecutive -cmap RdBu -clim 0,30
 
 
 We get a map of the longest sequence of wet days present in each of the three databases
