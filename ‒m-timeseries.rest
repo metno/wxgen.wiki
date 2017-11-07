@@ -4,7 +4,7 @@ To show a timeseries of the aggregated values, use the following command:
 
    wxgen verif unweighted.nc weighted.nc -v 0,1 -m timeseries
 
-[[images/timeseries3.gif]]
+[[images/timeseries.gif]]
 
 Selecting variables
 -------------------
@@ -18,4 +18,4 @@ By default, all gridpoints are averaged together when showing the timeseries. Us
 
 .. code-block:: bash
 
-   wxgen verif noweight.nc -v 0 -m timeseries -lat 60 -lon 10
+   wxgen verif unweighted.nc weighted.nc -v 0 -m timeseries -lat 60 -lon 10
