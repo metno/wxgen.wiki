@@ -7,3 +7,6 @@ The distribution plot shows the (long-term) average for each scenario. Since the
 [[images/distribution.gif]]
 
 Each dot in the graph is a scenario. As was evident in the ``-m variance`` figure, the imulated scenarios do not have as many extreme yearly temperature averages.
+
+The plot can be combined with ``-a`` and/or ``-tr``. For example, the following shows the fraction of winter days for each member:
+
