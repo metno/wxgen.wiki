@@ -8,18 +8,4 @@ To compute variance, the climatology is first removed from the signal. After thi
 
 [[images/variance_1.gif]]
 
-Example
--------
-
-.. code-block:: bash
-
-    wxgen verif -v 0 truth.nc  -m variance
-
-
-To make the plot easier to read it is possible to log-transform the axis: 
-
-
-.. code-block:: bash
-
-    wxgen verif -v 0 truth.nc  -m variance -xlog -ylog
-
+The ``-xlog`` option make the x-axis logarithmic, which makes it easier to view the full range of timescales. A ``-ylog`` option is also supported.
