@@ -1,6 +1,4 @@
-This shows ensemble statistics for each leadtime. The main options are -a and -tr
-
-To show the ensemble mean as a function of leadtime:
+This shows ensemble statistics for each leadtime. By default, the plot shows the ensemble mean:
 
 .. code-block:: bash
 
