@@ -5,6 +5,6 @@ Example
 
 .. code-block:: bash
 
-   wxgen verif truth.nc sim.nc -v 0 -m autocorr -xlog
+   wxgen verif truth.nc unweighted.nc weighted.nc -v 0 -m autocorr -xlog
    
-[[images/autocorr.png]]
+[[images/autocorr.gif]]
