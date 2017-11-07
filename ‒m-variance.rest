@@ -8,4 +8,4 @@ To compute variance, the climatology is first removed from the signal. After thi
 
 [[images/variance_1.gif]]
 
-The ``-xlog`` option make the x-axis logarithmic, which makes it easier to view the full range of timescales. A ``-ylog`` option is also supported.
+The ``-xlog`` option make the x-axis logarithmic, which makes it easier to view the full range of timescales. ``-ylog`` option is also supported.
