@@ -8,7 +8,7 @@ Wxgen creates weather time-series that are:
 The program offers many different options for creating these time-series and allows a comparison of various combinations of options.
 
 The generator uses a database of large scale weather sequences from the ECMWF model. The generator can create gridded output on the same scale as the database (0.25° by 0.25°). Below is an example of 10 simulations of 1000 day length for temperature and precipitation for a single point (Oslo):
-[[images/timeseries3.gif]]
+[[images/timeseries.gif]]
 
 Download test database
 ----------------------
