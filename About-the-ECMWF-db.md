@@ -28,4 +28,15 @@ To fix this, a quantile mapping correction has been applied to each leadtime. Th
 
 Estimation of solar radiation
 -----------------------------
-The raw data in the database does not include incoming solar radiation. We diagnose this value [more from Cristian here].
+The raw data in the database does not include incoming solar radiation. We diagnose this value by using a model based on the articles by Sozzi et al. (2002) and Van Ulden, Holtslag (1985). The incoming solar radiation at ground level in the presence of clouds (RG) is modelled as:
+
+RG = RG0 * (1 + b1 * TC^b2 )
+
+where: RG0 is the incoming solar radiation under clear skies; TC is the total cloud cover (e.g. simulated by the weather generator); b1 and b2 are empirical coefficients, which may depend on the region under study.
+
+
+
+References:
+Sozzi R, Valentini M, Georgiadis T. Introduzione alla turbolenza atmosferica: concetti, stime, misure. Pitagora; 2002
+
+Van Ulden AP, Holtslag AA. Estimation of atmospheric boundary layer parameters for diffusion applications. Journal of Climate and Applied Meteorology. 1985 Nov;24(11):1196-207.
