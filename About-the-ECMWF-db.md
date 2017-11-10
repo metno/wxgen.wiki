@@ -37,6 +37,6 @@ where: RG0 is the incoming solar radiation under clear skies; TC is the total cl
 
 
 References:
-Sozzi R, Valentini M, Georgiadis T. Introduzione alla turbolenza atmosferica: concetti, stime, misure. Pitagora; 2002
 
-Van Ulden AP, Holtslag AA. Estimation of atmospheric boundary layer parameters for diffusion applications. Journal of Climate and Applied Meteorology. 1985 Nov;24(11):1196-207.
+* Sozzi R, Valentini M, Georgiadis T. Introduzione alla turbolenza atmosferica: concetti, stime, misure. Pitagora; 2002
+* Van Ulden AP, Holtslag AA. Estimation of atmospheric boundary layer parameters for diffusion applications. Journal of Climate and Applied Meteorology. 1985 Nov;24(11):1196-207.
