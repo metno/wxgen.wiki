@@ -28,15 +28,34 @@ To fix this, a quantile mapping correction has been applied to each leadtime. Th
 
 Estimation of solar radiation
 -----------------------------
-The raw data in the database does not include incoming solar radiation. We diagnose this value by using a model based on the articles by Sozzi et al. (2002) and Van Ulden, Holtslag (1985). The incoming solar radiation at ground level in the presence of clouds (RG) is modelled as:
+The raw data in the database does not include incoming solar radiation. We diagnose this value by using a model based on the articles by _Sozzi et al._ (2002) and _Holtslag and Van Ulden_ (1985). The incoming solar radiation at ground level in the presence of clouds (RG, unit W/m^2) is modelled as:
 
 RG = RG0 * (1 + b1 * TC^b2 )
 
-where: RG0 is the incoming solar radiation under clear skies; TC is the total cloud cover (e.g. simulated by the weather generator); b1 and b2 are empirical coefficients, which may depend on the region under study.
+where: RG0 is the incoming solar radiation under clear skies; TC is the total cloud cover (e.g. simulated by the weather generator); b1 and b2 are empirical coefficients, which may depend on the specific region considered.
+
+The parametrization used for RG0 depends on the (refracted) solar elevation angle S: 
+
+RG0 = a1 * sin(S) * exp[-0.057/sin(S)]
+
+If sin(S) is less than a minimum value equal to (-a2/a1), with a2=-69 W/m^2 (_Holtslag and Van Ulden_ ,1985), then RG is set to 0 W/m^2.
+
+A total of three empirical coefficients need to be estimated within our diagnostic model: a1, b1, b2.
+The coefficients have been optimized so to better fit the incoming solar radiation measurements available in the [[Climate database of the Norwegian Meteorological Institute|http://data.met.no]] and the total cloud cover used is the one obtained from ECMWF model.
+The parmeter values are reported in the table:
+
+| coefficients        | value | units
+|---------------------|-------|------
+| a1                  |  1051 | W/m^2
+| b1                  |-0.845 | -
+| b2                  | 2.985 | -
+
+
+
 
 
 
 References:
 
 * Sozzi R, Valentini M, Georgiadis T. Introduzione alla turbolenza atmosferica: concetti, stime, misure. Pitagora; 2002
-* Van Ulden AP, Holtslag AA. Estimation of atmospheric boundary layer parameters for diffusion applications. Journal of Climate and Applied Meteorology. 1985 Nov;24(11):1196-207.
+* Holtslag AA and Van Ulden AP. Estimation of atmospheric boundary layer parameters for diffusion applications. Journal of Climate and Applied Meteorology. 1985 Nov;24(11):1196-207.
