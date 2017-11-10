@@ -6,7 +6,7 @@ When segments are joined together, the end state of one segment is used to searc
 
 First of all, the ``-v 0,1,2`` selects which variables to use in the simulation (which are indexed based on the order they appear in the database, in this case the first three, which are temperature, precipitation, and sea level pressure. if ``-v`` is not specified, then all variables are used.)
 
-The ``-w 1,2.5,0.001`` are weights that apply to the selected variables (in that order). In this example, the weight 1 is given to air temperature, 2.5 to precipitation, and 0.001 to sea level pressure. The weight should be proportional to the inverse of the standard deviation of the variable. The [[units|About-the-ECMWF-db]] of the variables are therefore important to know. Since sea level pressure is in Pa, the weight is proportionally smaller than the other variables.
+The ``-w 1,2.5,0.001`` are weights that apply to the selected variables (in that order). In this example, the weight 1 is given to air temperature, 2.5 to precipitation, and 0.001 to sea level pressure. The weight should be proportional to the required precision (i.e. inverse of the standard deviation) of the variable. The [[units|About-the-ECMWF-db]] of the variables are therefore important to know. Since sea level pressure is in Pa, the weight is proportionally smaller than the other variables.
 
 By default, the score is computed by adding the square differences multiplied by the weight for each variable. Check out [[this wiki page|Metric (‒m)]] for other metric options.
 
