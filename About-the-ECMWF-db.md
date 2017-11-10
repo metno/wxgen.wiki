@@ -28,7 +28,9 @@ To fix this, a quantile mapping correction has been applied to each leadtime. Th
 
 Estimation of solar radiation
 -----------------------------
-The raw data in the database does not include incoming solar radiation. We diagnose this value by using a model based on the articles by _Sozzi et al._ (2002) and _Holtslag and Van Ulden_ (1985). The incoming solar radiation at ground level in the presence of clouds (RG, unit W/m^2) is modelled as:
+The raw data in the database does not include incoming solar radiation. We diagnose this value by using a simple model that is the advantage of providing a realistic value that is consistent with the cloud cover in use.
+
+The model is based on the articles by _Sozzi et al._ (2002) and _Holtslag and Van Ulden_ (1985). The incoming solar radiation at ground level in the presence of clouds (RG, unit W/m^2) is modelled as:
 
 RG = RG0 * (1 + b1 * TC^b2 )
 
