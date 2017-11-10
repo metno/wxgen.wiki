@@ -41,8 +41,9 @@ RG0 = a1 * sin(S) * exp[-0.057/sin(S)]
 If sin(S) is less than a minimum value equal to (-a2/a1), with a2=-69 W/m^2 (_Holtslag and Van Ulden_ ,1985), then RG is set to 0 W/m^2.
 
 A total of three empirical coefficients need to be estimated within our diagnostic model: a1, b1, b2.
-The coefficients have been optimized so to better fit the incoming solar radiation measurements available in the [[Climate database of the Norwegian Meteorological Institute|http://data.met.no]] and the total cloud cover used is the one obtained from ECMWF model.
-The parmeter values are reported in the table:
+The coefficients have been optimized so to better fit the incoming solar radiation measurements available in the [[Climate database of the Norwegian Meteorological Institute|http://data.met.no]]. In particular: all the stations have been considered; the measurements at the hourly time step have been used; the time period considered ranges from 01.01.2014 to 12.31.2016. 
+The total cloud cover used to obtain the modelled RG is the one simulated by the ECMWF model, specifically we have considered the daily averaged cloud cover, as this is the variable provided by the weather generator to the users. 
+For example, suppose January 1st 2014 at a grid point has a daily averaged cloud cover of 0.4, then a cloud cover of 0.4 has been attributed to the 24 hours of January 1st 2014. The same operation has been done for all the days/hours between 01.01.2014 and 31.12.2016 and the total cloud cover has been extracted from the gridded dataset at the station points with hourly time steps. Then, the RG modelled values have been obtained as described above and they have been compared with the observed values. The optimization of a1, b1 and b2 has been done by using a maximum likelihood method. The optimal parameter values are reported in the table:
 
 | coefficients        | value | units
 |---------------------|-------|------
@@ -50,12 +51,11 @@ The parmeter values are reported in the table:
 | b1                  |-0.845 | -
 | b2                  | 2.985 | -
 
-
-
+[[images/bxp_mod_vs_obs_cloudfromEC.png]]
 
 
 
 References:
 
-* Sozzi R, Valentini M, Georgiadis T. Introduzione alla turbolenza atmosferica: concetti, stime, misure. Pitagora; 2002
-* Holtslag AA and Van Ulden AP. Estimation of atmospheric boundary layer parameters for diffusion applications. Journal of Climate and Applied Meteorology. 1985 Nov;24(11):1196-207.
+* Sozzi R, Valentini M, Georgiadis T. _Introduzione alla turbolenza atmosferica: concetti, stime, misure_. Pitagora; 2002
+* Holtslag AA and Van Ulden AP. _Estimation of atmospheric boundary layer parameters for diffusion applications_. Journal of Climate and Applied Meteorology. 1985 Nov;24(11):1196-207.
