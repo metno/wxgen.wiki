@@ -7,6 +7,7 @@
   - [[Database bins (‒b)]]
   - [[Metric (‒m)]]
   - [[Downscaling]]
+  - [[Other options]]
   - [[Summary]]
 * [[Creating truth scenarios]]
 * [[Verification]]
