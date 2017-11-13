@@ -1,4 +1,6 @@
-[Not implemented yet]
+To downscale the scenarios, the [[parameters file (8 MB)|http://thredds.met.no/thredds/fileServer/metusers/thomasn/wxgen/precip_downscaling_parameters.nc]] for downscaling must be downloaded.
+
+
 
 There are several downscaling options:
 - Stochastic simulation (precipitation and cloud area fraction)
