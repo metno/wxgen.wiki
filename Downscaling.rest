@@ -4,9 +4,3 @@ To downscale the scenarios, the [[parameters file (8 MB)|http://thredds.met.no/t
 
   wxgen sim -n 100 -t 365 -v 0,1,2 -w 1,2.5,0.001 -wl 4 -o sim.nc
   wxgen downscale sim.nc -o downscaled.nc -e 0 -p precip_downscaling_parameters.nc -v 1
-
-
-There are several downscaling options:
-- Stochastic simulation (precipitation and cloud area fraction)
-- Elevation correction (temperature)
-- Elevation gradient (windspeed, like in Klinogrid downscaling)
