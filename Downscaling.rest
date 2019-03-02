@@ -1,8 +1,0 @@
-To downscale the scenarios, the [[parameters file (8 MB)|http://thredds.met.no/thredds/fileServer/metusers/thomasn/wxgen/precip_downscaling_parameters.nc]] for downscaling must be downloaded.
-
-.. code-block:: bash
-
-  wxgen sim -n 100 -t 365 -v 0,1,2 -w 1,2.5,0.001 -wl 4 -o sim.nc
-  wxgen downscale sim.nc -o downscaled.nc -e 0 -p precip_downscaling_parameters.nc -v 1
-
-The ``-e`` option specifies which scenario to downscale, in this case the first scenario. The downscaled output will only contain one scenario in each file since the file size is large. To get more scenarios, rerun the last command with ``-e`` values from 0 to 100 and with different output filenames.
