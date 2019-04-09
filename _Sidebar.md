@@ -3,7 +3,7 @@
   - [[Weighting options (‒w)]]
   - [[Randomization (‒p)]]
   - [[Pre-joining (‒j)]]
-  - [[Join config (-jc)]
+  - [[Join config (-jc)]]
   - [[Spatial (Wavelet) matching (‒wl)]]
   - [[Database bins (‒b)]]
   - [[Metric (‒m)]]
