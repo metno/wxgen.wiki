@@ -12,8 +12,8 @@ The generator uses an archive of historical weather forecasts and stochastically
 Below is an example of 10 simulations of 1000 day length for temperature and precipitation for a single point (Oslo):
 [[images/timeseries.gif]]
 
-Download test database
-----------------------
+Example dataset
+---------------
 
 To use Wxgen, you will need to download the ECMWF-based database:
 
