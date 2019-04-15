@@ -4,7 +4,7 @@
   - [[Randomization (‒p)]]
   - [[Pre-joining (‒j)]]
   - [[Join config (-jc)]]
-  - [[Spatial (Wavelet) matching (‒wl)]]
+  - [[Spatial matching (‒s)]]
   - [[Database bins (‒b)]]
   - [[Metric (‒m)]]
   - [[Other options]]
