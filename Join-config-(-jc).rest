@@ -1,4 +1,4 @@
-A more flexible way to specify which grid points and variables to use in the joining, you can use the ```-jc``` option:
+A more flexible way to specify which grid points and variables to use in the joining, you can use the ``-jc`` option:
 
 .. code-block:: bash
 
@@ -12,4 +12,4 @@ This takes a filename (points.txt) as input, which is where the gridpoint/variab
    60;10;air_temperature_2m;1
    60;5;surface_air_pressure;0.005
 
-This file specifies two join points, one using temperature for the point (60,10) and one using surface air pressure at (60,5). Their weights are also specified. If the ```weight``` column is omitted, then all weights are set to 1.
+This file specifies two join points, one using temperature for the point (60,10) and one using surface air pressure at (60,5). Their weights are also specified. If the ``weight`` column is omitted, then all weights are set to 1.
