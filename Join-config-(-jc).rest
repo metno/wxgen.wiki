@@ -8,8 +8,8 @@ This takes a filename (points.txt) as input, which is where the gridpoint/variab
 
 .. code-block:: bash
 
-lat;lon;variable;weight
-60;10;air_temperature_2m;1
-60;5;surface_air_pressure;0.005
+   lat;lon;variable;weight
+   60;10;air_temperature_2m;1
+   60;5;surface_air_pressure;0.005
 
 This file specifies two join points, one using temperature for the point (60,10) and one using surface air pressure at (60,5). Their weights are also specified. If the ```weight``` column is omitted, then all weights are set to 1.
