@@ -4,7 +4,7 @@ A more flexible way to specify which grid points and variables to use in the joi
 
    wxgen sim -db db.nc -n 21 -t 365 -o j2.nc -jc points.txt
 
-This takes a filename (points.txt) as input, which is where the gridpoint/variables are defined. The format of this file is as follows:
+This takes a filename (points.txt) as input, which is where the gridpoint/variables are defined. The file is semicolon separated, and contains a header row followed by a set of join points:
 
 .. code-block:: bash
 
